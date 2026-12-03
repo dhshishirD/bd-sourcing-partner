@@ -8,6 +8,9 @@
     "directory": ".open-next/assets",
     "binding": "ASSETS"
   },
+  "vars": {
+    "NEXT_MINIMAL": "1"
+  },
   "observability": {
     "enabled": true
   }
