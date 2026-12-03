@@ -1,0 +1,44 @@
+{
+  "common": {
+    "submitRfq": "Submit an RFQ",
+    "findFactories": "Find Factories",
+    "becomeFactory": "Become a Verified Factory",
+    "signIn": "Sign In",
+    "getStarted": "Get Started",
+    "contactUs": "Contact Us",
+    "learnMore": "Learn more",
+    "viewAll": "View all",
+    "whatsappUs": "Message on WhatsApp",
+    "verifiedFactory": "Physically Verified",
+    "skipToContent": "Skip to main content"
+  },
+  "nav": {
+    "industries": "Industries",
+    "factories": "Factories",
+    "products": "Products",
+    "howItWorks": "How It Works",
+    "services": "Services",
+    "blog": "Insights",
+    "about": "About",
+    "contact": "Contact",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu"
+  },
+  "home": {
+    "eyebrow": "Gazipur & Dhaka · Physically Verified Manufacturing Network",
+    "headline": "Your trusted sourcing partner in Bangladesh",
+    "subheadline": "We personally inspect factories across Gazipur, Dhaka, Savar, and Narayanganj—matching overseas buyers directly with verified export manufacturers without middleman guesswork.",
+    "trustLine1": "On-site physical audits",
+    "trustLine2": "Trade licence & compliance checked",
+    "trustLine3": "Direct factory quotes, managed locally"
+  },
+  "footer": {
+    "description": "Independent B2B sourcing agency and verified manufacturer directory based in Gazipur & Dhaka, Bangladesh. Every listed factory is personally visited and vetted before introduction.",
+    "platformHeading": "Sourcing Platform",
+    "companyHeading": "Agency & Insights",
+    "legalHeading": "Legal & Policies",
+    "officeLabel": "Bangladesh Operations",
+    "rights": "All rights reserved.",
+    "privacyNote": "Factory contact details are protected to prevent unverified brokering and ensure compliant introductions."
+  }
+}
